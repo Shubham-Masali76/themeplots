@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.0.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "themeplots"
+version = "0.1.0"
+description = "Unified, multi-backend theming framework for Matplotlib, Seaborn, Plotly, and pandas plots."
+authors = [
+  { name = "Shubham" },
+]
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["matplotlib", "seaborn", "plotly", "visualization", "theme", "style", "pandas"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = [
+  "matplotlib>=3.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/themeplots"
+Source = "https://github.com/your-username/themeplots"
+Issues = "https://github.com/your-username/themeplots/issues"
+
+[project.optional-dependencies]
+seaborn = [
+  "seaborn>=0.12",
+]
+plotly = [
+  "plotly>=5.0",
+]
+dev = [
+  "pytest>=8.0",
+  "seaborn>=0.12",
+  "plotly>=5.0",
+  "build>=1.2",
+  "twine>=5.0",
+]
