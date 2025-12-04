@@ -26,9 +26,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-username/themeplots"
-Source = "https://github.com/your-username/themeplots"
-Issues = "https://github.com/your-username/themeplots/issues"
+Homepage = "https://github.com/Shubham-Masali76/themeplots"
+Source = "https://github.com/Shubham-Masali76/themeplots"
+Issues = "https://github.com/Shubham-Masali76/themeplots/issues"
 
 [project.optional-dependencies]
 seaborn = [
